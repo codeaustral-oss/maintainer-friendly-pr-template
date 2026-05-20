@@ -1,5 +1,7 @@
 # Maintainer-Friendly PR Template
 
+[![CI](https://github.com/codeaustral-oss/maintainer-friendly-pr-template/actions/workflows/ci.yml/badge.svg)](https://github.com/codeaustral-oss/maintainer-friendly-pr-template/actions/workflows/ci.yml)
+
 Reusable templates for small open-source contributions.
 
 The goal is to make a PR easy to review: clear problem, small change, honest verification, and no noisy context.

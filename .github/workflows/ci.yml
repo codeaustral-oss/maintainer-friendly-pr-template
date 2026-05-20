@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate template files
+        run: |
+          test -s README.md
+          test -s LICENSE
+          test -s .gitignore
+          test -s templates/pr.md
+          test -s templates/clarification-comment.md
+          test -s templates/review-response.md
+          test -s templates/private-payout-response.md
+          test -s templates/bounty-claim.md
+          test -s templates/duplicate-check.md
