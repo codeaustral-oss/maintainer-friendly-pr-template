@@ -1,15 +1,15 @@
 ### Summary
 
-Fixes <issue link>.
+Fixes the linked issue with a scoped implementation.
 
 ### What Changed
 
-- <short description of the implementation>
-- <short description of tests/docs/verification>
+- Implemented the requested behavior using the existing project patterns.
+- Added or updated focused verification coverage.
 
 ### Verification
 
-- [ ] <command or manual check>
+- Ran the relevant local test or manual scenario and included the result in the pull request description.
 
 ### Notes
 
